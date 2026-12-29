@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1"><title>Forest Shift</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<canvas id="game" aria-label="Three-lane forest driving game"></canvas>
+<div class="hud"><div class="brand">FOREST SHIFT<small>WOODLAND DRIVE</small></div><div class="meters"><div class="meter"><span>DISTANCE</span><b id="dist">0 <small>m</small></b></div><div class="meter"><span>SPEED</span><b id="speed">60 <small>km/h</small></b><div class="speedBar"><i id="speedbar"></i></div></div><button class="pause" id="pause" aria-label="Pause game">Ⅱ</button></div></div>
+<div class="bottom"><div><div class="lanes" id="lane"><i></i><i class="active"></i><i></i></div><small>LANE <span id="laneNo">2</span> / 3</small></div><div class="help">← → Change lane &nbsp; · &nbsp; ↑ ↓ Speed &nbsp; · &nbsp; P Pause</div><div class="touch"><button data-key="ArrowLeft" aria-label="Move left">←</button><button data-key="ArrowDown" aria-label="Brake">↓</button><button data-key="ArrowUp" aria-label="Accelerate">↑</button><button data-key="ArrowRight" aria-label="Move right">→</button></div></div>
+<div class="overlay" id="overlay"><div class="panel"><div class="eyebrow" id="eyebrow">ENDLESS ARCADE</div><h1 id="heading">Forest<br>Shift</h1><p id="message">Three lanes. One wild road. Dodge fallen logs, rocks and road barriers as you drive deeper into the forest.</p><button class="main" id="start">Start drive</button><div class="keys"><div><kbd>←</kbd><kbd>→</kbd> Steer</div><div><kbd>↑</kbd><kbd>↓</kbd> Speed</div></div><div class="best" id="best">BEST DISTANCE · 0 m</div></div></div>
+  <script src="js/state.js"></script>
+  <script src="js/renderer.js"></script>
+  <script src="js/gameplay.js"></script>
+  <script src="js/controls.js"></script>
+  <script src="js/main.js"></script></body>
+</html>
+
